@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://cjecbd4ewmmw"]
+
+[ext_resource type="Script" uid="uid://b73qhkvvsa6ja" path="res://AxelRod/Tournois.gd" id="1_yg1eq"]
+[ext_resource type="Script" uid="uid://dpyclsjsds12i" path="res://AxelRod/Strategies/Tit_for_tat.gd" id="2_oiavl"]
+[ext_resource type="Script" uid="uid://esi1dk3ead0b" path="res://AxelRod/Strategies/Random.gd" id="3_wkv24"]
+[ext_resource type="Script" uid="uid://sc5v2avrovcl" path="res://AxelRod/Strategies/All_D.gd" id="4_uoq3g"]
+[ext_resource type="Script" uid="uid://db8y7r65xgayd" path="res://AxelRod/Strategies/Joss.gd" id="5_f4ekk"]
+[ext_resource type="Script" uid="uid://b7f22w2j3hkd" path="res://AxelRod/Strategies/Tester.gd" id="6_7buku"]
+[ext_resource type="Script" uid="uid://cemwq6g2455e" path="res://AxelRod/Strategies/Pigeon.gd" id="7_lot3m"]
+[ext_resource type="Script" uid="uid://cllj6qn4i7cu6" path="res://AxelRod/Strategies/Indecis.gd" id="8_qs5md"]
+
+[node name="Tournois" type="Node" unique_id=471526868]
+script = ExtResource("1_yg1eq")
+nb_tours = 200
+random_seed = 200
+metadata/_custom_type_script = "uid://b73qhkvvsa6ja"
+
+[node name="TitForTat" type="Node" parent="." unique_id=499246925]
+script = ExtResource("2_oiavl")
+metadata/_custom_type_script = "uid://dpyclsjsds12i"
+
+[node name="Random" type="Node" parent="." unique_id=74710283]
+script = ExtResource("3_wkv24")
+metadata/_custom_type_script = "uid://esi1dk3ead0b"
+
+[node name="All_D" type="Node" parent="." unique_id=731933564]
+script = ExtResource("4_uoq3g")
+metadata/_custom_type_script = "uid://sc5v2avrovcl"
+
+[node name="Joss" type="Node" parent="." unique_id=570561640]
+script = ExtResource("5_f4ekk")
+metadata/_custom_type_script = "uid://db8y7r65xgayd"
+
+[node name="Tester" type="Node" parent="." unique_id=1383299191]
+script = ExtResource("6_7buku")
+metadata/_custom_type_script = "uid://b7f22w2j3hkd"
+
+[node name="Pigeon" type="Node" parent="." unique_id=109530294]
+script = ExtResource("7_lot3m")
+metadata/_custom_type_script = "uid://cemwq6g2455e"
+
+[node name="Indecis" type="Node" parent="." unique_id=1614394919]
+script = ExtResource("8_qs5md")
+metadata/_custom_type_script = "uid://cllj6qn4i7cu6"

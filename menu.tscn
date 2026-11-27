@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b7xh0xk5c3qk"]
 
 [ext_resource type="Script" uid="uid://diuu8mlv8dcqr" path="res://menu.gd" id="1_ouk20"]
-[ext_resource type="PackedScene" uid="uid://cjecbd4ewmmw" path="res://tournois.tscn" id="2_mae5d"]
+[ext_resource type="PackedScene" uid="uid://cjecbd4ewmmw" path="res://AxelRod/tournois.tscn" id="2_mae5d"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jsdsd"]
 bg_color = Color(0.3529412, 0.3529412, 0.3529412, 1)

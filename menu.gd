@@ -3,13 +3,13 @@ extends Control
 ##SCRIPT CREE A L'AIDE DE CLAUDE POUR FAIRE L'EXECUTABLE
 
 const STRATEGIES: Dictionary = {
-	"ALL-D": preload("res://Strategies/All_D.gd"),
-	"TIT-FOR-TAT": preload("res://Strategies/Tit_for_tat.gd"),
-	"RANDOM": preload("res://Strategies/Random.gd"),
-	"JOSS": preload("res://Strategies/Joss.gd"),
-	"TESTER": preload("res://Strategies/Tester.gd"),
-	"PIGEON": preload("res://Strategies/Pigeon.gd"),
-	"INDECIS": preload("res://Strategies/Indecis.gd"),
+	"ALL-D": preload("res://AxelRod/Strategies/All_D.gd"),
+	"TIT-FOR-TAT": preload("res://AxelRod/Strategies/Tit_for_tat.gd"),
+	"RANDOM": preload("res://AxelRod/Strategies/Random.gd"),
+	"JOSS": preload("res://AxelRod/Strategies/Joss.gd"),
+	"TESTER": preload("res://AxelRod/Strategies/Tester.gd"),
+	"PIGEON": preload("res://AxelRod/Strategies/Pigeon.gd"),
+	"INDECIS": preload("res://AxelRod/Strategies/Indecis.gd"),
 }
 
 const NOMS_CHOIX: Array[String] = ["C", "D"]
