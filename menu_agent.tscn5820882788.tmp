@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dl8rp1lllmhib"]
+
+[ext_resource type="Script" uid="uid://de32rjoqpwso1" path="res://T-Shirts/menu_agents.gd" id="1_rnxpe"]
+
+[node name="MenuAgent" type="Control" unique_id=1373663513]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_rnxpe")
+metadata/_custom_type_script = "uid://de32rjoqpwso1"
